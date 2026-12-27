@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "220592128043",
+    "project_id": "mbas-wahyu",
+    "storage_bucket": "mbas-wahyu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:220592128043:android:c017506b1ccfefaaf7aa6e",
+        "android_client_info": {
+          "package_name": "com.example.ResepMasak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF9ZycXBBW2n4IcwDtUWLZ6LrXQwZ5mR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:220592128043:android:81fe332791e8c809f7aa6e",
+        "android_client_info": {
+          "package_name": "com.example.loginapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF9ZycXBBW2n4IcwDtUWLZ6LrXQwZ5mR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:220592128043:android:01c93368dc1de6ccf7aa6e",
+        "android_client_info": {
+          "package_name": "com.example.resepmasak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF9ZycXBBW2n4IcwDtUWLZ6LrXQwZ5mR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
